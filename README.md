@@ -192,3 +192,6 @@ ISC
 ---
 
 **Desenvolvido com ❤️ usando Node.js e PostgreSQL**
+
+
+<!-- TESTE DE SINCRONIZACAO GITHUB-LOVABLE: 23/12/2026 -->
